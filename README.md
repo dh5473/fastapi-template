@@ -1,5 +1,3 @@
-# BebeSnap AI
-
 ## Setup
 
 ### Install uv
